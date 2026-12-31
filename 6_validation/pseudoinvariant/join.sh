@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=join_pseudoinvariant_2025
+#SBATCH --job-name=join_pseudoinvariant
 #SBATCH --account=fc_mel
 #SBATCH --partition=savio3
 #SBATCH --time=1:00:00

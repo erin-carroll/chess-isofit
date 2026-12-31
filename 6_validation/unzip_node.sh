@@ -1,10 +1,11 @@
 #!/bin/bash
 #SBATCH --job-name=chess_unpack
 #SBATCH --partition=savio3
+#SBATCH --account=fc_mel
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=16
-#SBATCH --time=4:00:00
+#SBATCH --time=6:00:00
 #SBATCH --mail-type=ALL
 #SBATCH --mail-user=erin_carroll@berkeley.edu
 #SBATCH --output=/global/home/users/erin_carroll/logs/%j_%x.out
@@ -13,7 +14,7 @@
 set -euo pipefail
 
 # Run from CHESS with bash unzip_node.sh ACCOUNT [QOS] [PARTITION]
-root=/global/scratch/users/erin_carroll/CHESS/2025/ALMO/flightline
+root=/global/scratch/users/erin_carroll/CHESS/2018/CRBU/flightline
 dest=$root/extracted
 if [[ ${1:-} == --batch ]]; then
     echo "Processing $3 archives on $(hostname) in groups of up to 8 concurrent workers"

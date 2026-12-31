@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=extract_pseudoinvariant_2025
+#SBATCH --job-name=extract_pseudoinvariant
 #SBATCH --account=fc_mel
 #SBATCH --partition=savio3
 #SBATCH --time=2:00:00
