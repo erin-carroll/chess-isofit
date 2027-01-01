@@ -14,7 +14,7 @@ insitu = pd.read_csv('data/2025/insitu_validation_target_mean.csv')
 targets = ['airpark', 'rainbow_park_grass', 'low_talus_slope']
 insitu = insitu[insitu['site'].isin(targets)]
 
-rfl = pd.read_csv('data/2025/rfl_insitu_2025.csv')
+rfl = pd.read_csv('data/validation/rfl_insitu_2025.csv')
 
 print(insitu.shape, rfl.shape)
 print(rfl.columns)
